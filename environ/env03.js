@@ -1,31 +1,42 @@
 
-let count = 0;
+$(document).ready(function () {
 
-let environmentTitle = "The Room That Refuses Morning";
+    let count = 0;
 
-let environmentElements = ["curtain", "dust", "warm floor", "half-open door"];
+    let environmentTitle = "The Room That Refuses Morning";
 
-let mainEntity = {
-    name: "The Curtain",
-    type: "soft border",
-    mood: "suspicious",
-    isMoving: true,
-    favoriteElement: environmentElements[1]
-};
+    let environmentElements = [
+        "curtain",
+        "dust",
+        "warm floor",
+        "half-open door"
+    ];
 
-$("#title-button").click(function () {
-    $("#environment-output").html(environmentTitle);
-});
+    let mainEntity = {
+        name: "The Curtain",
+        type: "soft border",
+        mood: "suspicious",
+        isMoving: true,
+        favoriteElement: environmentElements[1]
+    };
 
-$("#objects-button").click(function () {
-    $("#environment-output").html(environmentElements.join(", "));
-});
+    $("#title-button").click(function () {
+        $("#environment-output").text(environmentTitle);
+    });
 
-$("#room-button").click(function () {
-    $("#environment-output").html(mainEntity.name + ": " + mainEntity.mood);
-});
+    $("#objects-button").click(function () {
+        $("#environment-output").text(environmentElements.join(", "));
+    });
 
-$("#count-button").click(function () {
-    count = count + 1;
-    $("#environment-output").html("Touches: " + count);
+    $("#room-button").click(function () {
+        $("#environment-output").text(mainEntity.name + ": " + mainEntity.mood);
+    });
+
+    $("#count-button").click(function () {
+        count = count + 1;
+        $("#environment-output").text("Touches: " + count);
+    });
+
+    console.log("JavaScript loaded successfully!");
+
 });

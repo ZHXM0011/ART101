@@ -1,28 +1,78 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <!-- All techy stuff goes here, inside HEAD -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Overall title of your page -->
-    <title>Lab 4</title>
+    <title>The Needy Button</title>
 
-    <!-- jQuery library -->
+    <link rel="stylesheet" href="lab04.css">
+
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
-    <!-- Link to external JavaScript file -->
     <script src="lab04.js" defer></script>
 </head>
 
 <body>
-    <!-- Main content goes here, inside BODY -->
-    <h1>Lab 4: Data Button</h1>
 
-    <button id="needy-button">click me</button>
+    <header id="top">
 
-    <div id="output"></div>
+        <p class="subtitle">THE NEEDY CREATURE</p>
+
+        <h1>The Needy Button</h1>
+
+        <p class="description">
+            A small creature that feeds on your attention.
+        </p>
+
+    </header>
+
+    <main id="main">
+
+        <div class="creature-box">
+
+            <div class="creature-symbol">
+                <div class="face">• ᴗ •</div>
+            </div>
+
+            <button id="needy-button">
+                Feed Me
+            </button>
+
+            <div class="stats">
+
+                <div class="stat">
+                    <h2>Attention</h2>
+                    <p id="count">Clicks: 0</p>
+                </div>
+
+                <div class="stat">
+                    <h2>Emotional State</h2>
+                    <p id="mood">Mood: sleepy</p>
+                </div>
+
+            </div>
+
+            <div class="observation">
+
+                <h2>Observation Log</h2>
+
+                <div id="output" aria-live="polite">
+                    The creature is waiting for your attention.
+                </div>
+
+            </div>
+
+            <button id="reset-button">
+                Let It Rest
+            </button>
+
+        </div>
+
+    </main>
+
 </body>
 
 </html>

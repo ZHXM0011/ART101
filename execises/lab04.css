@@ -215,3 +215,34 @@ footer {
         transition: none;
     }
 }
+
+
+
+.creature-symbol.following {
+    position: fixed;
+    margin: 0;
+    z-index: 100;
+    pointer-events: none;
+}
+
+
+
+.creature-symbol.following .face {
+    background-color: #d8c9a7;
+    color: #263c2b;
+
+    box-shadow:
+        0 0 20px #d8c9a780,
+        0 0 40px #d8c9a740;
+
+    border-color: #f0ebdc;
+}
+
+
+.instructions {
+    font-size: 13px;
+    font-style: italic;
+    color: #9cae97;
+    line-height: 1.8;
+    margin: 20px auto;
+}

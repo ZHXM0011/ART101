@@ -1,46 +1,146 @@
-body {
-    background: #263c2b;
-    padding: 50px;
-}
 
-img {
-    width: 190px;
+* {
+    box-sizing: border-box;
 }
 
 body {
-    background-color: #2f5b34;
-    font-family: Arial, sans-serif;
+    background: linear-gradient(160deg, #263c2b, #17291e);
+    color: #f0ebdc;
+    font-family: Georgia, "Times New Roman", serif;
     text-align: center;
     margin: 0;
+    padding: 50px 24px;
+    min-height: 100vh;
+}
+
+h1 {
+    font-size: 42px;
+    font-weight: normal;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    color: #d8c9a7;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #c5cdbf;
+    max-width: 650px;
+    margin: 16px auto;
 }
 
 #top {
-    padding: 30px;
+    max-width: 1000px;
+    margin: 0 auto 40px;
+    padding: 30px 20px 50px;
+    border-bottom: 1px solid #657861;
+}
+
+img {
+    display: block;
+    width: 190px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 3px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
 }
 
 #art1 {
     width: 300px;
+    border: 6px solid #d8c9a7;
+    box-shadow: 0 8px 25px #00000040;
 }
 
 #main {
     display: flex;
     justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
     gap: 40px;
-    padding: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 0;
 }
 
 .artwork {
-    width: 300px;
+    width: 340px;
+    max-width: 100%;
+    padding: 20px;
+    background-color: #ffffff08;
+    border: 1px solid #657861;
+    border-radius: 6px;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
 }
 
-#art2 {
-    width: 100%;
+.artwork:hover {
+    background-color: #ffffff10;
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px #00000030;
 }
 
+#art2,
 #art3 {
     width: 100%;
+    border: 4px solid #d8c9a7;
 }
 
-p {
-    font-size: 16px;
+
+.artwork p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 20px 5px 5px;
+}
+
+
+img:hover {
+    transform: scale(1.02);
+}
+
+
+a {
+    color: #d8c9a7;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+a:hover {
+    border-color: #d8c9a7;
+}
+
+::selection {
+    background-color: #d8c9a7;
+    color: #263c2b;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 25px 16px;
+    }
+
+    h1 {
+        font-size: 30px;
+        letter-spacing: 2px;
+    }
+
+    #main {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+
+    .artwork {
+        width: 100%;
+        max-width: 340px;
+    }
 }

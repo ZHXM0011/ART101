@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <!-- All techy stuff goes here, inside HEAD -->
     <meta charset="UTF-8">
@@ -20,12 +19,52 @@
 </head>
 
 <body>
-    <!-- Main content goes here, inside BODY -->
-    <h1>Lab 5</h1>
 
-    <button id="good-button">Click and guess</button>
+    <header id="top">
 
-    <div id="output"></div>
+        <p class="subtitle">ART 101 LAB 05</p>
+
+        <h1>The Oracle's Trials</h1>
+
+        <div class="decoration">✧</div>
+
+        <p class="description">
+            What will be the right number?.
+            <br>
+            Choose wisely and trust your intuition.
+        </p>
+
+    </header>
+
+    <main id="main">
+
+        <div class="trials">
+
+            <div class="trial">
+                <p class="symbol">Ⅰ</p>
+                <h2>The Number</h2>
+                <p>Discover the hidden number.</p>
+                <button id="good-button">Guess a Number</button>
+            </div>
+
+        </div>
+
+        <div class="output-box">
+
+            <div id="output" aria-live="polite">
+                The oracle awaits your answer.
+            </div>
+
+            <button id="reset-button">Reset</button>
+
+        </div>
+
+    </main>
+
+    <footer>
+        The answer is not 5.
+    </footer>
+
 </body>
 
 </html>

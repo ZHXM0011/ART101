@@ -1,32 +1,74 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Environment 03</title>
+    <title>The Room That Refuses Morning</title>
 
-    <link rel="stylesheet" href="env03.css">
+    <link href="env03.css" rel="stylesheet" type="text/css">
 
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-
-    <script src="env03.js" defer></script>
 </head>
 
 <body>
 
-    <button id="title-button">Reveal Title</button>
+    <div id="top">
 
-    <button id="objects-button">Reveal Objects</button>
+        <p class="subtitle">ENVIRONMENT STUDY — 001</p>
 
-    <button id="room-button">Reveal Room</button>
+        <h1>The Room That Refuses Morning</h1>
 
-    <button id="count-button">Touch</button>
+        <div class="decoration">✦</div>
 
-    <div id="environment-output"></div>
+        <p class="description">
+            Something in this room is still awake.
+            <br>
+            Choose an action to observe your surroundings.
+        </p>
+
+    </div>
+
+    <main id="main">
+
+        <div class="buttons">
+
+            <button id="title-button">
+                Discover the Room
+            </button>
+
+            <button id="objects-button">
+                Observe the Objects
+            </button>
+
+            <button id="room-button">
+                Examine the Curtain
+            </button>
+
+            <button id="count-button">
+                Touch the Room
+            </button>
+
+        </div>
+
+        <div class="output-box">
+
+            <h2>Observation Log</h2>
+
+            <p id="environment-output" aria-live="polite">
+                The room is waiting.
+            </p>
+
+        </div>
+
+    </main>
+
+    <footer>
+        The room remembers.
+    </footer>
+
+    <script src="script.js"></script>
 
 </body>
-
 </html>
